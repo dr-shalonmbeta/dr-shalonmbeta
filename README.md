@@ -6,7 +6,7 @@
 
 I work on a simple question with awkward answers: when a measurement looks strange, is the physics strange, or did we not watch for long enough?
 
-My doctoral research at the University of Edinburgh asked this of particles moving through disordered media, where diffusion can look unusually slow over short observation periods. I have since carried the same question into geothermal wells and seasonal rainfall forecasts in East Africa, where data are limited and decisions still have to be made.
+My doctoral research at the University of Edinburgh asked this of particles moving through disordered media, where diffusion can look unusually slow over short observation periods. The same question runs through my work on geothermal wells and seasonal rainfall forecasts in East Africa, where data are limited and decisions still have to be made.
 
 I now teach mathematical methods, statistical physics and computational physics. I also design problems that test whether AI models can derive a result, turn it into code, and notice when a plausible number breaks a physical law.
 
