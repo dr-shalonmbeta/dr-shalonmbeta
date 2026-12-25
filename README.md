@@ -2,6 +2,8 @@
 
 **Mathematical physicist · Lecturer in Physics, University of Nairobi**
 
+[Portfolio](https://dr-shalonmbeta.github.io/) | [ORCID 0009-0002-1761-4300](https://orcid.org/0009-0002-1761-4300)
+
 ## About me
 
 I work on a simple question with awkward answers: when a measurement looks strange, is the physics strange, or did we not watch for long enough?
@@ -36,7 +38,7 @@ I now teach mathematical methods, statistical physics and computational physics.
 ## Education
 
 - **PhD in Mathematical Physics**, University of Edinburgh. Thesis: *Finite-Time Effects and Anomalous Diffusion in Disordered Media*
-- **MSc in Applied Mathematics**, Kenyatta University
+- **MSc in Applied Mathematics**, Kenyatta University. Dissertation: *Inverse Estimation of Thermal Diffusivity from Transient Borehole Temperatures*
 - **BSc in Physics**, University of Nairobi
 
 ## Tools
