@@ -27,6 +27,11 @@ I now teach mathematical methods, statistical physics and computational physics.
 
 *Independent demonstration projects, built with AI assistance and using synthetic data. Each has tests and a section on its limits.*
 
+## Publications
+
+- **How long must a truncated random walk be observed before its diffusion looks normal?** Figshare. [doi.org/10.6084/m9.figshare.35493034](https://doi.org/10.6084/m9.figshare.35493034)
+- **When a good fit gives the wrong temperature: model error in formation temperature estimates from borehole recovery.** Figshare. [doi.org/10.6084/m9.figshare.35493043](https://doi.org/10.6084/m9.figshare.35493043)
+
 ## Experience
 
 - **Lecturer in Physics**, University of Nairobi (2026 – present)
